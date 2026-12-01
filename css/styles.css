@@ -453,6 +453,16 @@ header.site:not(.solid):not(.is-scrolled) .btn:hover {
   color: rgba(255, 255, 255, 0.9);
 }
 
+.hero-page .lede a {
+  color: var(--btn-text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.hero-page.legal-hero h1 {
+  max-width: 22ch;
+}
+
 .hero-page .actions {
   margin-top: 30px;
   display: flex;
@@ -2137,6 +2147,58 @@ footer a {
     grid-template-columns: 1fr;
     gap: 2px;
   }
+}
+
+.legal {
+  padding-top: 24px;
+}
+
+.legal-body {
+  max-width: 720px;
+}
+
+.legal-body h2 {
+  margin-top: 36px;
+  font-size: clamp(22px, 2.6vw, 28px);
+  color: var(--green-deep);
+}
+
+.legal-body p,
+.legal-body li {
+  color: var(--ink-soft);
+  font-size: 16.5px;
+  line-height: 1.7;
+}
+
+.legal-body p {
+  margin: 14px 0 0;
+}
+
+.legal-body ul {
+  margin: 14px 0 0;
+  padding-left: 1.2em;
+}
+
+.legal-body li {
+  margin-top: 8px;
+}
+
+.legal-body .hero-page a,
+.legal-body a {
+  color: var(--green-deep);
+}
+
+.legal-close {
+  margin-top: 40px !important;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+  font-size: 15px !important;
+}
+
+.faq-terms {
+  margin-top: 28px;
+  font-size: 15.5px;
+  color: var(--ink-soft);
 }
 
 @media (prefers-reduced-motion: reduce) {
